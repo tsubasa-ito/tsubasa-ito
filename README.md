@@ -32,6 +32,12 @@
 | リアルシールをデジタルコレクション<br/>あなただけのシール帳を作ろう | 仲間と励まし合いながら<br/>目標を習慣化するモバイルアプリ |
 | <img src="https://img.shields.io/badge/-Swift-F05138.svg?logo=swift&style=flat"> <img src="https://img.shields.io/badge/-SwiftUI-0071E3.svg?logo=swift&style=flat"> | <img src="https://img.shields.io/badge/-React_Native-61DAFB.svg?logo=react&style=flat"> <img src="https://img.shields.io/badge/-Expo-000020.svg?logo=expo&style=flat"> <img src="https://img.shields.io/badge/-Supabase-3FCF8E.svg?logo=supabase&style=flat"> |
 
+| <a href="https://tsubasa-ito.github.io/mono/">mono</a> | |
+| :--: | :--: |
+| <img src="./images/Mono.png" width="500px" alt="mono" /> | |
+| キーを打つたびにメカニカルキーボードの<br/>打鍵音が鳴るMac用メニューバーアプリ | |
+| <img src="https://img.shields.io/badge/-Swift-F05138.svg?logo=swift&style=flat"> <img src="https://img.shields.io/badge/-SwiftUI-0071E3.svg?logo=swift&style=flat"> <img src="https://img.shields.io/badge/-macOS-000000.svg?logo=apple&style=flat"> | |
+
 ### 過去に作ったもの
 
 | コスカン |
@@ -44,7 +50,7 @@
 
 **言語**: TypeScript / JavaScript / Swift / PHP / Dart
 
-**フロントエンド**: React / Next.js / Vue.js / React Native / Flutter
+**フロントエンド**: React / Next.js / Vue.js / React Native / Flutter / SwiftUI
 
 **バックエンド**: Laravel
 
